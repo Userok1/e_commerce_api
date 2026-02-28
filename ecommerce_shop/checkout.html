@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой магазин - Оформление заказа</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">E-COMMERCE</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Товары</a>
+                <a href="cart.html" class="nav-link cart-link">
+                    Корзина
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>Оформление заказа</h1>
+        
+        <div id="checkoutContent">
+            <form id="checkoutForm" onsubmit="processOrder(event)">
+                <div class="checkout-grid">
+                    <div class="checkout-form">
+                        <h2>Информация о покупателе</h2>
+                        
+                        <div class="form-group">
+                            <label for="name">Имя:</label>
+                            <input type="text" id="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Телефон:</label>
+                            <input type="tel" id="phone" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="address">Адрес доставки:</label>
+                            <textarea id="address" rows="3" required></textarea>
+                        </div>
+                    </div>
+
+                    <div class="checkout-summary">
+                        <h2>Ваш заказ</h2>
+                        <div id="orderItems" class="order-items">
+                            <!-- Товары будут добавлены через JavaScript -->
+                        </div>
+                        
+                        <div class="order-total">
+                            <strong>Итого:</strong>
+                            <strong id="orderTotal">0 ₽</strong>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large" id="submitOrder">
+                            Перейти к оплате
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

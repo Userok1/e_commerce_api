@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой магазин - Главная</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">E-COMMERCE</a>
+            <div class="nav-links">
+                <a href="index.html" class="nav-link active">Товары</a>
+                <a href="cart.html" class="nav-link cart-link">
+                    Корзина
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <h1>Наши товары</h1>
+        
+        <!-- Здесь вы можете вставить свои товары -->
+        <div class="products-grid" id="productsGrid">
+            <!-- Товар 1 - пример -->
+            <div class="product-card" data-id="1">
+                <img src="https://via.placeholder.com/300x200" alt="Товар 1" class="product-image">
+                <h3 class="product-title">Смартфон X Pro</h3>
+                <p class="product-description">Современный смартфон с отличной камерой и мощным процессором</p>
+                <div class="product-price">49 990 ₽</div>
+                <button class="add-to-cart-btn" onclick="addToCart(1)">В корзину</button>
+            </div>
+
+            <!-- Товар 2 - пример -->
+            <div class="product-card" data-id="2">
+                <img src="https://via.placeholder.com/300x200" alt="Товар 2" class="product-image">
+                <h3 class="product-title">Ноутбук Ultra</h3>
+                <p class="product-description">Легкий и мощный ноутбук для работы и развлечений</p>
+                <div class="product-price">79 990 ₽</div>
+                <button class="add-to-cart-btn" onclick="addToCart(2)">В корзину</button>
+            </div>
+
+            <!-- Товар 3 - пример -->
+            <div class="product-card" data-id="3">
+                <img src="https://via.placeholder.com/300x200" alt="Товар 3" class="product-image">
+                <h3 class="product-title">Наушники SoundMax</h3>
+                <p class="product-description">Беспроводные наушники с шумоподавлением</p>
+                <div class="product-price">12 990 ₽</div>
+                <button class="add-to-cart-btn" onclick="addToCart(3)">В корзину</button>
+            </div>
+
+            <!-- Товар 4 - пример -->
+            <div class="product-card" data-id="4">
+                <img src="https://via.placeholder.com/300x200" alt="Товар 4" class="product-image">
+                <h3 class="product-title">Умные часы WatchFit</h3>
+                <p class="product-description">Отслеживание активности и уведомления со смартфона</p>
+                <div class="product-price">15 990 ₽</div>
+                <button class="add-to-cart-btn" onclick="addToCart(4)">В корзину</button>
+            </div>
+
+            <!-- Товар 5 - пример -->
+            <div class="product-card" data-id="5">
+                <img src="https://via.placeholder.com/300x200" alt="Товар 5" class="product-image">
+                <h3 class="product-title">Планшет TabPro</h3>
+                <p class="product-description">Компактный планшет для учебы и развлечений</p>
+                <div class="product-price">32 990 ₽</div>
+                <button class="add-to-cart-btn" onclick="addToCart(5)">В корзину</button>
+            </div>
+
+            <!-- Товар 6 - пример -->
+            <div class="product-card" data-id="6">
+                <img src="https://via.placeholder.com/300x200" alt="Товар 6" class="product-image">
+                <h3 class="product-title">Фитнес-браслет Active</h3>
+                <p class="product-description">Мониторинг пульса, сна и физической активности</p>
+                <div class="product-price">4 990 ₽</div>
+                <button class="add-to-cart-btn" onclick="addToCart(6)">В корзину</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
